@@ -1,104 +1,52 @@
-<!-- Web Dev Banner -->
-
-![Profile views](https://komarev.com/ghpvc/?username=thistooshallpasss&color=dc143c&style=flat-square&abbreviated=true)
-
-![MasterHead](https://user-images.githubusercontent.com/80781196/190216139-7697aa5a-c9a0-4bd6-80bf-3aca76a2e1c8.gif)
-
-
-# 💫 **Hi 👋, I'm Harsh Yadav**
-A passionate **AI & Full-Stack Developer** from India 🚀
-
-📩 **Email Me:** [harsh.12925.software@gmail.com](mailto:harsh.12925.software@gmail.com) — for collaborations, projects, or just to talk tech! 😄
-
-- 🔭 **I’m currently working on:** AI-powered applications integrating LLMs, FastAPI, and RAG pipelines
-- 🌱 **I’m currently learning:** Advanced model optimization, LangChain, and cloud deployment (AWS)
--👯 **I’m looking to collaborate on:** AI/ML research, full-stack, or open-source projects
-- 🤔 **I’m looking for help with:** Improving model interpretability and production-level scaling
-- 💬 **Ask me about:** Python, Machine Learning, React, APIs, or anything AI-driven
-- 📫 **How to reach me:** [harsh.12925.software@gmail.com](mailto:harsh.12925.software@gmail.com)
-- 😄 **Pronouns:** He/Him
-- ⚡ **Fun fact:** I love exploring how small ideas can evolve into impactful tech solutions!. 😎
-
-
-
-![GitHub followers](https://img.shields.io/github/followers/thistooshallpasss?style=social)
-![GitHub User's stars](https://img.shields.io/github/stars/thistooshallpasss?style=social)
-![Visitor](https://visitor-badge.laobi.icu/badge?page_id=thistooshallpasss)
-<img src="https://komarev.com/ghpvc/?username=thistooshallpasss" alt="thistooshallpasss" />
-
-
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/harshyadavdev) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:harsh.12925.software@gmail.com) 
-
-
-
-<!-- Snake Game Repo View -->
-
 <div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+
+# Hi, I'm Harsh Yadav
+
+**Software Engineer & Automation Developer · Analyst @ HSBC**  
+B.Tech. IT, IIIT Allahabad · Bengaluru, India
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=vercel&logoColor=white)](https://my-portfolio-kappa-nine-49.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshyadavdev/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harsh.12925.software@gmail.com)
+[![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/thistooshallpa)
+
 </div>
 
+---
 
-# 💻 Tech Stack:
-### 🧠 Languages & Frameworks
+### About Me
 
-![Python](https://img.shields.io/badge/-Python-05122A?style=flat&logo=python)&nbsp;
-![C++](https://img.shields.io/badge/-C++-05122A?style=flat&logo=c%2B%2B&logoColor=00599C)&nbsp;
-![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript)&nbsp;
-![TypeScript](https://img.shields.io/badge/-TypeScript-05122A?style=flat&logo=typescript)&nbsp;
-![SQL](https://img.shields.io/badge/-SQL-05122A?style=flat&logo=mysql)&nbsp;
-
-![React](https://img.shields.io/badge/-React-05122A?style=flat&logo=react)&nbsp;
-![Node.js](https://img.shields.io/badge/-Node.js-05122A?style=flat&logo=node.js)&nbsp;
-![Express.js](https://img.shields.io/badge/-Express.js-05122A?style=flat&logo=express)&nbsp;
-![Flask](https://img.shields.io/badge/-Flask-05122A?style=flat&logo=flask)&nbsp;
-![FastAPI](https://img.shields.io/badge/-FastAPI-05122A?style=flat&logo=fastapi)&nbsp;
-
-![TensorFlow](https://img.shields.io/badge/-TensorFlow-05122A?style=flat&logo=tensorflow)&nbsp;
-![PyTorch](https://img.shields.io/badge/-PyTorch-05122A?style=flat&logo=pytorch)&nbsp;
-![Scikit-learn](https://img.shields.io/badge/-Scikit--Learn-05122A?style=flat&logo=scikit-learn)&nbsp;
-![Pandas](https://img.shields.io/badge/-Pandas-05122A?style=flat&logo=pandas)&nbsp;
-![NumPy](https://img.shields.io/badge/-NumPy-05122A?style=flat&logo=numpy)&nbsp;
-![OpenCV](https://img.shields.io/badge/-OpenCV-05122A?style=flat&logo=opencv)&nbsp;
+- Building **full-stack applications**, **out-of-core analytical engines** (DuckDB, Apache Parquet, FastAPI, React), and **enterprise automation pipelines** at **HSBC**.
+- Focused on scalable backend systems, high-throughput data processing, and clean developer/user experiences.
+- Competitive programmer — **CodeChef Starters Global Rank 18, 20, and 99**.
 
 ---
 
-### 🧩 Tools & Platforms
+### Highlighted Work
 
-![Git](https://img.shields.io/badge/-Git-05122A?style=flat&logo=git)&nbsp;
-![GitHub](https://img.shields.io/badge/-GitHub-05122A?style=flat&logo=github)&nbsp;
-![Postman](https://img.shields.io/badge/-Postman-05122A?style=flat&logo=postman)&nbsp;
-![Docker](https://img.shields.io/badge/-Docker-05122A?style=flat&logo=docker)&nbsp;
-![VS Code](https://img.shields.io/badge/-VS%20Code-05122A?style=flat&logo=visual-studio-code)&nbsp;
-![Jupyter](https://img.shields.io/badge/-Jupyter-05122A?style=flat&logo=jupyter)&nbsp;
-![Anaconda](https://img.shields.io/badge/-Anaconda-05122A?style=flat&logo=anaconda)&nbsp;
-![MySQL](https://img.shields.io/badge/-MySQL-05122A?style=flat&logo=mysql)&nbsp;
-![MongoDB](https://img.shields.io/badge/-MongoDB-05122A?style=flat&logo=mongodb)&nbsp;
+- **PRISM — Local Out-of-Core BI & Pivot Engine** *(HSBC)*: Standalone Windows desktop app (`React`, `TypeScript`, `FastAPI`, `DuckDB`, `ZSTD Parquet`, `PyInstaller`) enabling sub-second (`~40–70 ms`) pivot analysis over **20 GB+ / 200+ column** datasets on 8–16 GB RAM machines.
+- **PD Attribution & DQC Automation Suite** *(HSBC)*: Multi-threaded Python desktop pipeline (`CustomTkinter`, `Pandas`, `OpenPyXL`, `python-pptx`) cutting a 2-week manual regulatory reporting cycle to **~4 minutes (>99% reduction)**.
+- **[FutureRank](https://github.com/thistooshallpasss/FutureRank)**: Full-stack JEE rank prediction portal (`Node.js`, `Express`, `React`, `MySQL`, `Python`) serving 500+ users with >90% accuracy.
+- **[TalkTrace](https://github.com/thistooshallpasss/TalkTrace)**: Interactive chat analytics dashboard (`React`, `Flask`, `Pandas`, `Recharts`) computing 50+ metrics and sentiment insights.
+- **[SmartSummarizer](https://github.com/thistooshallpasss/SmartSummarizer)**: AI document & PDF summarization app (`React`, `Node.js`, `Express`, `OpenAI API`).
 
 ---
 
-### 🎨 Design & Deployment
+### Tech Stack
 
-![Figma](https://img.shields.io/badge/-Figma-05122A?style=flat&logo=figma)&nbsp;
-![Canva](https://img.shields.io/badge/-Canva-05122A?style=flat&logo=canva)&nbsp;
-![Vercel](https://img.shields.io/badge/-Vercel-05122A?style=flat&logo=vercel)&nbsp;
-![Netlify](https://img.shields.io/badge/-Netlify-05122A?style=flat&logo=netlify)&nbsp;
-![Render](https://img.shields.io/badge/-Render-05122A?style=flat&logo=render)&nbsp;
-
-# 📊 GitHub Stats:
-
-[![Harsh's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=thistooshallpasss&theme=tokyonight)](https://github.com/thistooshallpasss)
-
-| ![Harsh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=thistooshallpasss&show_icons=true&theme=tokyonight) | ![Harsh's GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=thistooshallpasss&theme=tokyonight) |
-| --- | --- |
-| ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=thistooshallpasss&theme=tokyonight) | ![GitHub Stars](https://github-readme-stats.vercel.app/api?username=thistooshallpasss&show_icons=true&locale=en&count_private=true&hide_rank=true&custom_title=My%20GitHub%20Stats&disable_animations=true&theme=tokyonight) |
-
-
-
-![Jokes Card](https://readme-jokes.vercel.app/api?theme=tokyonight)
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | `C++` · `Python` · `TypeScript` · `JavaScript` · `SQL` · `Java` |
+| **Frontend** | `React` · `Next.js` · `Tailwind CSS` · `Redux Toolkit` · `Recharts` · `@dnd-kit` |
+| **Backend & APIs** | `FastAPI` · `Node.js` · `Express.js` · `Flask` · `REST APIs` · `WebSockets` |
+| **Data & Storage** | `DuckDB` · `Apache Parquet` · `Pandas` · `MySQL` · `MongoDB` · `Redis` · `Elasticsearch` |
+| **DevOps & Tools** | `Git` · `Docker` · `PyInstaller` · `Bash` · `Vercel` · `Render` |
 
 ---
-[![](https://visitcount.itsvg.in/api?id=thistooshallpasss&icon=0&color=0)](https://visitcount.itsvg.in)
 
+<div align="center">
 
+<!-- [![Harsh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=thistooshallpasss&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/thistooshallpasss)
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=thistooshallpasss&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/thistooshallpasss) -->
+
+</div>
